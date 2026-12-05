@@ -1,9 +1,9 @@
+
 import type { Metadata } from "next";
-import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "بكيل فون | نظام إدارة المحل",
-  description: "نظام إدارة المبيعات والصيانة والمخزون - بكيل فون",
+  title: "بكيل فون | نظام الإدارة",
+  description: "نظام إدارة محل وورشة بكيل فون",
 };
 
 export default function RootLayout({
@@ -13,7 +13,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ar" dir="rtl">
-      <body>{children}</body>
+      <body
+        style={{
+          margin: 0,
+          fontFamily: "Arial, sans-serif",
+          background: "#f5f7fb",
+        }}
+      >
+        {children}
+      </body>
     </html>
   );
 }
