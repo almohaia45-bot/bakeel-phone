@@ -1,0 +1,46 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  direction: rtl;
+}
+
+body {
+  font-family: 'Cairo', Arial, sans-serif;
+  background: #f5f7fb;
+  color: #172554;
+  min-height: 100vh;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+main {
+  width: 100%;
+  min-height: 100vh;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 15px !important;
+  }
+}
